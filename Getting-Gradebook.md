@@ -13,4 +13,5 @@ session.getGradebook().then(gradebook => {
    console.error(error)
 })
 ```
-In the example above, you can access the `Gradebook` instance either in the Promise callback, or store it somewhere else (in this case, `window.gradebook`).
+You can access the `Gradebook` instance either in the Promise callback, or store it somewhere else.
+In the example above, I'm storing the gradebook into `window.gradebook` so I can use it elsewhere.
